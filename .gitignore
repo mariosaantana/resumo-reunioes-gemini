@@ -1,0 +1,7 @@
+# Dados pessoais de quem usa
+config.env
+*.local.env
+prompt.final.md
+
+__pycache__/
+.DS_Store
